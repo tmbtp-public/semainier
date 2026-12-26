@@ -37,7 +37,7 @@
       <li>Non daté — vous écrivez la semaine, rien à recommencer en janvier</li>
       <li>Sans inscription, sans compte, sans e-mail à donner</li>
     </ul>
-    <a class="btn" href="Semainier-enseignant-gratuit.zip">Télécharger le semainier — PDF</a>
+    <a class="btn" id="dl" href="Semainier-enseignant-gratuit.zip">Télécharger le semainier — PDF</a>
     <div class="small">8 fichiers PDF dans un seul ZIP, prêt à imprimer. Aucune donnée demandée.</div>
     <div class="paid">Vous voulez le carnet complet, avec le suivi des élèves et les pages de réunion ? <a href="https://www.etsy.com/listing/4644293374">Le pack de 6 pages est ici</a>.</div>
   </div>
@@ -47,5 +47,14 @@
   </div>
 </div>
 <footer>Semainier enseignant, non daté, A4 et US Letter. Fichier créé avec des outils d'IA.</footer>
+<script data-goatcounter="https://semainier.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+  document.getElementById('dl').addEventListener('click', function () {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: 'download-click', event: true });
+    }
+  });
+</script>
 </body>
 </html>
